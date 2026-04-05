@@ -1,0 +1,22 @@
+# Godot 4 editor cache
+# This folder is generated locally by the editor and rebuilt automatically.
+.godot/
+
+# Export/build output
+# Ignore generated exports if you create them inside the project folder.
+.export/
+export_presets.cfg.bak
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Editor settings
+# Optional editor-only settings that usually do not need to be shared.
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
