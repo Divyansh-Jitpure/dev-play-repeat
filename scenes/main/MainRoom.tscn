@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://b1rfsohqovyxh"]
+
+[ext_resource type="PackedScene" uid="uid://c3cmgu80ibvx8" path="res://scenes/player/Player.tscn" id="1_fri3i"]
+[ext_resource type="Script" uid="uid://b0pgs16b4w0ow" path="res://scenes/main/interaction_zone.gd" id="2_cm3hd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fri3i"]
+size = Vector2(575, 188)
+
+[node name="MainRoom" type="Node2D" unique_id=1630970808]
+
+[node name="Player" parent="." unique_id=927918296 instance=ExtResource("1_fri3i")]
+
+[node name="DevZone" type="Area2D" parent="." unique_id=38916744]
+script = ExtResource("2_cm3hd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DevZone" unique_id=10204321]
+position = Vector2(287.5, 554)
+shape = SubResource("RectangleShape2D_fri3i")
+
+[node name="Label" type="Label" parent="DevZone" unique_id=1007648856]
+visible = false
+offset_left = 419.0
+offset_top = 436.0
+offset_right = 474.0
+offset_bottom = 459.0
+text = "Press E"
+
+[connection signal="body_entered" from="DevZone" to="DevZone" method="_on_body_entered"]
+[connection signal="body_exited" from="DevZone" to="DevZone" method="_on_body_exited"]

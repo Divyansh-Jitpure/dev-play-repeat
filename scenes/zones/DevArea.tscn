@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cel2nq0bhpb12"]
+
+[ext_resource type="Script" uid="uid://741thdusw0rp" path="res://scenes/zones/dev_area.gd" id="1_odtv8"]
+
+[node name="DevArea" type="Node2D" unique_id=234784259]
+script = ExtResource("1_odtv8")
+
+[node name="Label" type="Label" parent="." unique_id=1954280870]
+offset_left = 54.0
+offset_top = 31.0
+offset_right = 124.0
+offset_bottom = 54.0
+text = "Dev Area
+Press ESC to go back"
